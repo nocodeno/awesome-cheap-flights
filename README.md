@@ -70,6 +70,7 @@ Route maps: pick an airport and see every destination.
 ## Price alerts
 
 - [Flight Map World bot](https://flightmapworld.com/telegram-bot) - Telegram bot: where you can fly from your airport, the cheapest dates for any route, and a message when a fare drops to your price. No account.
+- [Flight Map World extension](https://microsoftedge.microsoft.com/addons/detail/flbcdgjkpjejaigpnccdingnkhlkaggj) - Browser extension for Microsoft Edge: where you can fly from your airport, a price check on flight search sites with cheaper dates and airports, and price alerts. No account.
 - [Google Flights](https://www.google.com/travel/flights) - Track prices for a route or exact dates and get an email when they change.
 - [Hopper](https://www.hopper.com) - App that predicts whether a fare will rise or fall.
 
